@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Gravitas+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <style>
+            body {
+                margin: 0;
+                background-color: #101010;
+            }
+            #nav-bar-container {
+                position: fixed;
+                width: 100%;
+                padding-block: 1rem;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                z-index: 1;
+            }
+            #nav-bar {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                justify-content: center;
+
+                padding-block: 1rem;
+                padding-inline: 2rem;
+                border-radius: 10000px;
+
+                user-select: none;
+                background-color: #000000a0;
+                backdrop-filter: blur(5px);
+                border: 1px solid #404040;
+                box-shadow: 0 0.5rem 56px 0 #000000bf;
+            }
+            #nav-bar #logo {
+                height: 2rem;
+                margin-left: 0.5rem;
+                margin-right: 3rem;
+                pointer-events: none;
+            }
+            #sitemap {
+                font-family: sans-serif;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+            }
+            #sitemap > a {
+                padding-inline: 1rem;
+                border-radius: 0.5rem;
+                color: #aaaaaa;
+                text-decoration: none;
+                transition: color linear 80ms;
+            }
+            #sitemap > a:hover {
+                color: #ffffff
+            }
+            #content {
+                padding-top: 8rem;
+                position: relative;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 80rem;
+            }
+            .big-text {
+                color: #e0e0e0;
+                margin: 0;
+                font-size: 3rem;
+                text-align: center;
+                font-family: "Montserrat", sans-serif;
+                font-weight: 200;
+                font-style: normal;
+            }
+            .huge-text {
+                color: #e0e0e0;
+                margin: 0;
+                font-size: 12rem;
+                text-align: center;
+                font-family: "Gravitas One", serif;
+                font-weight: 400;
+                font-style: normal;
+            }
+            #product {
+                width: 100%;
+                height: 45.5rem;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+            }
+            #product > img {
+                height: 100%;
+            }
+            #product > #left {
+                border-bottom-left-radius: 3rem;
+                border-top-left-radius: 3rem;
+            }
+            #product > #right {
+                border-bottom-right-radius: 3rem;
+                border-top-right-radius: 3rem;
+                filter: invert(90%);
+            }
+            #content > p {
+                width: 100%;
+                text-align: start
+                ;
+                color: #e0e0e0;
+                margin: 0;
+                font-size: 1.3rem;
+                font-family: "Montserrat", sans-serif;
+                font-weight: 400;
+                font-style: normal;
+            }
+            #content > .spacer {
+                height: 3rem;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="nav-bar-container">
+            <div id="nav-bar">
+                <img id="logo" src="./assets/logo_text.svg">
+                <nav id="sitemap">
+                    <a href="/">Inicio</a>
+                    <a href="/">Productos</a>
+                    <a href="/">Sobre nosotros</a>
+                </nav>
+            </div>
+        </div>
+        <div id="content">
+            <div>
+                <p class="big-text">Experimenta el</p>
+                <p class="huge-text">silencio<span style="color: #ff0000">.</span></p>
+            </div>
+            <div id="product">
+                <img id="left" src="./assets/producto.png">
+                <img id="right" src="./assets/planos_vert.png">
+            </div>
+            <div class="spacer"></div>
+            <p>
+                DISCS es un sistema de cancelación de sonido activa que elimina
+                todos los ruidos a su alrededor.
+            </p>
+        </div>
+    </body>
+</html>
